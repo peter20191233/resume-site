@@ -83,13 +83,23 @@
       <h2 id="new-games-section-title">Новые игры</h2>
 
       <article class="game-card" id="gta-game" aria-labelledby="gta-title">
-        <div class="game-cover">
-          <figure class="game-shot">
-            <a href="assets/gta-korytov-gameplay.jpg?v=20261212" target="_blank" rel="noopener noreferrer" aria-label="Открыть скриншот GTA в полном размере">
-              <img src="assets/gta-korytov-gameplay.jpg?v=20261212" alt="Городская улица в игре GTA: герой и автомобиль" width="1440" height="900" loading="lazy">
-            </a>
-            <figcaption>Скриншот игрового процесса</figcaption>
-          </figure>
+        <div class="game-cover game-gallery" data-gallery aria-label="Скриншоты: GTA">
+          <div class="gallery-heading"><span><svg class="visual-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#v-game"/></svg> Кадры игры</span><div class="gallery-controls"><button type="button" data-gallery-prev aria-label="Предыдущие кадры GTA" aria-controls="gta-gallery">←</button><button type="button" data-gallery-next aria-label="Следующие кадры GTA" aria-controls="gta-gallery">→</button></div></div>
+          <div class="gallery-track" id="gta-gallery" tabindex="0" role="region" aria-label="Галерея GTA. Листайте стрелками клавиатуры.">
+            <figure class="game-shot">
+              <a href="assets/gta-korytov-gameplay.jpg?v=20261212" target="_blank" rel="noopener noreferrer" aria-label="Открыть игровой процесс GTA">
+                <img src="assets/gta-korytov-gameplay.jpg?v=20261212" alt="Городская улица в игре GTA: герой и автомобиль" width="1440" height="900">
+              </a>
+              <figcaption>Игровой процесс</figcaption>
+            </figure>
+            <figure class="game-shot">
+              <a href="assets/gta-korytov-title.jpg?v=20261212" target="_blank" rel="noopener noreferrer" aria-label="Открыть стартовый экран GTA">
+                <img src="assets/gta-korytov-title.jpg?v=20261212" alt="Стартовый экран игры GTA Korytov" width="1440" height="900" loading="lazy">
+              </a>
+              <figcaption>Стартовый экран</figcaption>
+            </figure>
+          </div>
+          <div class="gallery-footer"><span>Листайте · нажмите на кадр, чтобы увеличить</span><output data-gallery-count aria-live="polite"></output></div>
         </div>
         <div class="game-body">
           <span class="game-tag">Добавлено · <time datetime="2026-12-12">12 декабря 2026 года</time></span>
@@ -102,7 +112,7 @@
 
       <article class="game-card" id="nimbus-salvagers-game" aria-labelledby="nimbus-salvagers-title">
         <div class="game-cover">
-          <figure class="game-shot">
+          <figure class="game-shot game-shot-mobile">
             <a href="assets/nimbus-salvagers-gameplay.jpg?v=20261212" target="_blank" rel="noopener noreferrer" aria-label="Открыть скриншот Nimbus Salvagers в полном размере">
               <img src="assets/nimbus-salvagers-gameplay.jpg?v=20261212" alt="Игровой экран Nimbus Salvagers: парящие платформы и HUD" width="390" height="640" loading="lazy">
             </a>
