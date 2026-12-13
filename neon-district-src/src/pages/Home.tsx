@@ -24,14 +24,14 @@ export default function Home() {
 
   return (
     <div id="game-root" data-state="title">
-      <canvas id="game-canvas" ref={canvasRef} aria-label="Трёхмерный игровой город Neon District" />
+      <canvas id="game-canvas" ref={canvasRef} aria-label="Трёхмерный игровой город GTA District" />
       <div className="vignette" />
       <div id="damage-flash" />
 
       <section id="title-screen" className="screen" aria-label="Главное меню">
         <div className="title-content">
           <div className="brand-tag">ORIGINAL 3D CRIME SANDBOX</div>
-          <h1>NEON<br /><span>DISTRICT</span></h1>
+          <h1>GTA<br /><span>DISTRICT</span></h1>
           <p className="title-lead">Город не спит. Ты — тоже.</p>
           <p className="title-copy">Угоняй машины, выполняй три контракта и уходи от погони. Здесь каждый прохожий и каждая патрульная сирена — часть твоей истории.</p>
           <div className="title-actions">

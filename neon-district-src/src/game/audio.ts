@@ -1,7 +1,7 @@
 import type { WeaponId } from "./config";
 
 export type SfxId = "hit" | "pickup" | "ui" | "explosion" | "win" | "lose" | "reload" | "crash" | "empty";
-const MUTE_KEY = "neon-district.muted";
+const MUTE_KEY = "gta-district.muted";
 function readMuted(): boolean { try { return localStorage.getItem(MUTE_KEY) === "1"; } catch { return false; } }
 
 export class AudioSystem {
