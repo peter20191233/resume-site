@@ -4,6 +4,9 @@
 .design-dark main{position:relative}
 .section{position:relative}
 .section h2:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--accent),transparent);opacity:.22;margin-left:12px}
+.highlights-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.highlights-grid>.card{display:flex;flex-direction:column}
+.highlights-grid>.card .game-actions{margin-top:auto;padding-top:10px}
 .design-dark .game-card{display:flex;flex-direction:column;overflow:hidden;min-width:0}
 .design-dark .game-gallery{display:block;order:0;padding:24px 24px 18px;border-radius:0;min-width:0;background:radial-gradient(ellipse at 30% 0,#273f4a,transparent 65%),#15212b!important;border-bottom:1px solid var(--line)}
 #osm-game-release .game-gallery{background:radial-gradient(ellipse at 75% 0,#283e38,transparent 65%),#162420!important}
@@ -104,6 +107,7 @@ button:focus-visible,.gallery-track:focus-visible{outline:3px solid var(--accent
 }
 @media(max-width:700px){
  .achievements-grid{grid-template-columns:1fr}
+ .highlights-grid{grid-template-columns:1fr}
  .section h2:after{margin-left:0}.design-dark #about{grid-template-columns:1fr;gap:24px}
  .interest-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.interest-node{padding:20px 15px;flex-direction:column;gap:10px;align-items:flex-start}.interest-node span{font-size:14px}
  .design-dark .game-gallery{padding:18px 14px 14px}.gallery-heading{font-size:13px;margin-bottom:14px}
